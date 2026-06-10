@@ -1,0 +1,82 @@
+.wrapper {
+  padding: 60px 20px;
+  background-color: #fafafa;
+  text-align: center;
+  font-family: "Arial", sans-serif;
+
+  .mainTitle {
+    color: #764ba2; // Сүрөттөгү кызгылт түс
+    font-size: 32px;
+    margin-bottom: 5px;
+  }
+
+  .subTitle {
+    color: #777;
+    margin-bottom: 40px;
+  }
+
+  .container {
+    max-width: 850px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .card {
+    background: #fff;
+    border-radius: 15px;
+    padding: 25px;
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    text-align: left;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+
+    // ХОВЕР ЭФФЕКТИ
+    transition: all 0.3s ease; // Өзгөрүүнүн жумшактыгы
+    cursor: pointer;
+
+    &:hover {
+      transform: translateY(-5px); // Өйдө көтөрүлөт
+      box-shadow: 0 10px 20px rgba(210, 61, 255, 0.15); // Көлөкөсү өзгөрөт
+      border-color: #764ba2;
+    }
+
+    .iconBox {
+      width: 45px;
+      height: 45px;
+      background: #f0f0f0;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .content {
+      .year {
+        background: #764ba2;
+        color: white;
+        padding: 3px 12px;
+        border-radius: 20px;
+        font-size: 13px;
+        font-weight: bold;
+        display: inline-block;
+        margin-bottom: 10px;
+      }
+
+      h3 {
+        margin: 0 0 8px 0;
+        font-size: 18px;
+        color: #333;
+      }
+
+      p {
+        margin: 0;
+        color: #999;
+        font-size: 14px;
+      }
+    }
+  }
+}
