@@ -1,5 +1,5 @@
 .hero {
-  height: 90vh;
+  min-height: 90vh;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -7,27 +7,33 @@
 
   background: linear-gradient(90deg, #667eea, #764ba2);
   color: white;
+
+  padding: 40px 20px;
 }
 
 .content {
   max-width: 800px;
+  width: 100%;
 }
 
 h1 {
   font-size: 56px;
   font-weight: 700;
+  line-height: 1.2;
 }
 
 p {
   margin: 16px 0 30px;
   font-size: 20px;
   opacity: 0.9;
+  line-height: 1.6;
 }
 
 .buttons {
   display: flex;
   gap: 16px;
   justify-content: center;
+  flex-wrap: wrap;
 }
 
 .primary {
@@ -56,5 +62,103 @@ p {
   &:hover {
     background: white;
     color: #4facfe;
+  }
+}
+
+/* ========================= */
+/* Laptop */
+/* ========================= */
+
+@media (max-width: 1024px) {
+  h1 {
+    font-size: 48px;
+  }
+
+  p {
+    font-size: 18px;
+  }
+}
+
+/* ========================= */
+/* Tablet */
+/* ========================= */
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: 80vh;
+    padding: 40px 15px;
+  }
+
+  h1 {
+    font-size: 38px;
+  }
+
+  p {
+    font-size: 17px;
+    margin: 15px 0 25px;
+  }
+
+  .buttons {
+    gap: 12px;
+  }
+
+  .primary,
+  .outline {
+    padding: 12px 22px;
+    font-size: 15px;
+  }
+}
+
+/* ========================= */
+/* Mobile */
+/* ========================= */
+
+@media (max-width: 480px) {
+  .hero {
+    min-height: 75vh;
+    padding: 30px 15px;
+  }
+
+  h1 {
+    font-size: 30px;
+    line-height: 1.3;
+  }
+
+  p {
+    font-size: 15px;
+    margin: 12px 0 22px;
+  }
+
+  .buttons {
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+  }
+
+  .primary,
+  .outline {
+    width: 100%;
+    max-width: 280px;
+    padding: 14px;
+    font-size: 15px;
+  }
+}
+
+/* ========================= */
+/* Small Mobile */
+/* ========================= */
+
+@media (max-width: 320px) {
+  h1 {
+    font-size: 24px;
+  }
+
+  p {
+    font-size: 14px;
+  }
+
+  .primary,
+  .outline {
+    max-width: 100%;
   }
 }

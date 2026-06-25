@@ -47,7 +47,6 @@
   color: black;
 
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
-
   transition: 0.3s;
 
   &:hover {
@@ -59,6 +58,7 @@
 .icon {
   width: 64px;
   height: 64px;
+  min-width: 64px;
   border-radius: 15px;
 
   display: flex;
@@ -97,6 +97,7 @@
     font-size: 28px;
     color: #111827;
     font-weight: 600;
+    word-break: break-word;
   }
 }
 
@@ -137,20 +138,20 @@
   flex-wrap: wrap;
 }
 
+.callBtn,
+.telegramBtn {
+  padding: 15px 35px;
+  border-radius: 40px;
+  font-size: 17px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
 .callBtn {
   border: none;
   cursor: pointer;
-
-  padding: 15px 35px;
-  border-radius: 40px;
-
   color: white;
-  font-size: 17px;
-  font-weight: 600;
-
   background: linear-gradient(90deg, #667eea, #667eea);
-
-  transition: 0.3s;
 
   &:hover {
     transform: scale(1.05);
@@ -159,18 +160,9 @@
 
 .telegramBtn {
   cursor: pointer;
-
-  padding: 15px 35px;
-  border-radius: 40px;
-
-  font-size: 17px;
-  font-weight: 600;
-
-  background: #667eea;
   background: transparent;
   color: #667eea;
-
-  transition: 0.3s;
+  border: 2px solid #667eea;
 
   &:hover {
     background: #667eea;
@@ -179,14 +171,42 @@
   }
 }
 
+/* ========================= */
+/* Laptop */
+/* ========================= */
+
+@media (max-width: 1024px) {
+  .title h1 {
+    font-size: 48px;
+  }
+
+  .title p {
+    font-size: 20px;
+  }
+
+  .bottomCard h2 {
+    font-size: 34px;
+  }
+}
+
+/* ========================= */
+/* Tablet */
+/* ========================= */
+
 @media (max-width: 768px) {
+  #contact {
+    padding: 60px 0;
+  }
+
   .title {
+    margin-bottom: 35px;
+
     h1 {
-      font-size: 42px;
+      font-size: 40px;
     }
 
     p {
-      font-size: 18px;
+      font-size: 17px;
     }
   }
 
@@ -198,10 +218,15 @@
     padding: 18px;
   }
 
-  .info {
-    h3 {
-      font-size: 22px;
-    }
+  .icon {
+    width: 55px;
+    height: 55px;
+    min-width: 55px;
+    font-size: 24px;
+  }
+
+  .info h3 {
+    font-size: 22px;
   }
 
   .bottomCard {
@@ -213,11 +238,78 @@
 
     p {
       font-size: 16px;
+      line-height: 1.7;
     }
   }
 
   .buttons {
     flex-direction: column;
     align-items: center;
+  }
+
+  .callBtn,
+  .telegramBtn {
+    width: 100%;
+    max-width: 320px;
+  }
+}
+
+/* ========================= */
+/* Mobile */
+/* ========================= */
+
+@media (max-width: 480px) {
+  #contact {
+    padding: 40px 0;
+  }
+
+  .title h1 {
+    font-size: 30px;
+  }
+
+  .title p {
+    font-size: 15px;
+  }
+
+  .card {
+    flex-direction: column;
+    text-align: center;
+    gap: 12px;
+  }
+
+  .icon {
+    width: 50px;
+    height: 50px;
+    min-width: 50px;
+    font-size: 20px;
+  }
+
+  .info {
+    span {
+      font-size: 13px;
+    }
+
+    h3 {
+      font-size: 18px;
+    }
+  }
+
+  .bottomCard {
+    padding: 25px 15px;
+
+    h2 {
+      font-size: 22px;
+    }
+
+    p {
+      font-size: 14px;
+    }
+  }
+
+  .callBtn,
+  .telegramBtn {
+    width: 100%;
+    font-size: 15px;
+    padding: 14px 20px;
   }
 }

@@ -5,7 +5,7 @@
   font-family: "Arial", sans-serif;
 
   .mainTitle {
-    color: #764ba2; // Сүрөттөгү кызгылт түс
+    color: #764ba2;
     font-size: 32px;
     margin-bottom: 5px;
   }
@@ -33,28 +33,30 @@
     text-align: left;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
 
-    // ХОВЕР ЭФФЕКТИ
-    transition: all 0.3s ease; // Өзгөрүүнүн жумшактыгы
+    transition: all 0.3s ease;
     cursor: pointer;
 
     &:hover {
-      transform: translateY(-5px); // Өйдө көтөрүлөт
-      box-shadow: 0 10px 20px rgba(210, 61, 255, 0.15); // Көлөкөсү өзгөрөт
-      border-color: #764ba2;
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(210, 61, 255, 0.15);
     }
 
     .iconBox {
       width: 45px;
       height: 45px;
+      min-width: 45px;
+
       background: #f0f0f0;
       border-radius: 50%;
+
       display: flex;
       align-items: center;
       justify-content: center;
-      flex-shrink: 0;
     }
 
     .content {
+      flex: 1;
+
       .year {
         background: #764ba2;
         color: white;
@@ -76,6 +78,126 @@
         margin: 0;
         color: #999;
         font-size: 14px;
+        line-height: 1.6;
+      }
+    }
+  }
+}
+
+/* ========================= */
+/* Laptop */
+/* ========================= */
+
+@media (max-width: 1024px) {
+  .wrapper {
+    .mainTitle {
+      font-size: 28px;
+    }
+  }
+}
+
+/* ========================= */
+/* Tablet */
+/* ========================= */
+
+@media (max-width: 768px) {
+  .wrapper {
+    padding: 50px 15px;
+
+    .mainTitle {
+      font-size: 26px;
+    }
+
+    .subTitle {
+      font-size: 15px;
+      margin-bottom: 30px;
+    }
+
+    .card {
+      padding: 20px;
+      gap: 15px;
+
+      .content {
+        h3 {
+          font-size: 17px;
+        }
+
+        p {
+          font-size: 14px;
+        }
+      }
+    }
+  }
+}
+
+/* ========================= */
+/* Mobile */
+/* ========================= */
+
+@media (max-width: 480px) {
+  .wrapper {
+    padding: 40px 12px;
+
+    .mainTitle {
+      font-size: 22px;
+    }
+
+    .subTitle {
+      font-size: 14px;
+      margin-bottom: 25px;
+    }
+
+    .card {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+
+      padding: 18px;
+      gap: 12px;
+
+      .iconBox {
+        width: 50px;
+        height: 50px;
+      }
+
+      .content {
+        .year {
+          font-size: 12px;
+        }
+
+        h3 {
+          font-size: 16px;
+        }
+
+        p {
+          font-size: 13px;
+        }
+      }
+    }
+  }
+}
+
+/* ========================= */
+/* Small Mobile */
+/* ========================= */
+
+@media (max-width: 320px) {
+  .wrapper {
+    .mainTitle {
+      font-size: 20px;
+    }
+
+    .card {
+      padding: 15px;
+
+      .content {
+        h3 {
+          font-size: 15px;
+        }
+
+        p {
+          font-size: 12px;
+        }
       }
     }
   }
